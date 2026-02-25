@@ -1,0 +1,219 @@
+{
+  "session_id": "88aa0657-4320-46c9-a986-bb48ea1276f3",
+  "baseline_metrics": {
+    "wpm": 0.0,
+    "pitch_variance": 37.4,
+    "silence_ratio": 0.0,
+    "thinking_time": 0.0
+  },
+  "questions": [
+    {
+      "q_num": 0,
+      "role": "baseline",
+      "flags": [],
+      "verdict": "BASELINE",
+      "wpm": 0.0,
+      "pitch_variance": 37.4,
+      "silence_ratio": 0.0,
+      "thinking_time": 0.0,
+      "word_count": 0,
+      "avg_volume": 0.0014237056937066478,
+      "duration_s": 10.0,
+      "transcript": "(no speech detected)"
+    },
+    {
+      "q_num": 1,
+      "role": "question",
+      "wpm_delta_pct": 0.0,
+      "pitch_var_delta_pct": 4.3,
+      "flags": [
+        "Murmur / Low Audio"
+      ],
+      "integrity_status": "SUSPICIOUS",
+      "verdict": "SUSPICIOUS",
+      "murmur_detected": true,
+      "wpm": 0.0,
+      "pitch_variance": 39.0,
+      "silence_ratio": 0.0,
+      "thinking_time": 0.0,
+      "word_count": 0,
+      "avg_volume": 0.0013479414861088787,
+      "duration_s": 10.0,
+      "transcript": "(no speech detected)"
+    },
+    {
+      "q_num": 2,
+      "role": "question",
+      "wpm_delta_pct": 0.0,
+      "pitch_var_delta_pct": 3.7,
+      "flags": [
+        "Murmur / Low Audio"
+      ],
+      "integrity_status": "SUSPICIOUS",
+      "verdict": "SUSPICIOUS",
+      "murmur_detected": true,
+      "wpm": 0.0,
+      "pitch_variance": 38.8,
+      "silence_ratio": 0.0,
+      "thinking_time": 0.0,
+      "word_count": 0,
+      "avg_volume": 0.0011474119745252334,
+      "duration_s": 10.0,
+      "transcript": "(no speech detected)"
+    },
+    {
+      "q_num": 3,
+      "role": "question",
+      "wpm_delta_pct": 0.0,
+      "pitch_var_delta_pct": 70.1,
+      "flags": [
+        "Murmur / Low Audio"
+      ],
+      "integrity_status": "SUSPICIOUS",
+      "verdict": "SUSPICIOUS",
+      "murmur_detected": true,
+      "wpm": 200.0,
+      "pitch_variance": 63.6,
+      "silence_ratio": 0.0,
+      "thinking_time": 1.1,
+      "word_count": 5,
+      "avg_volume": 0.004502199801718445,
+      "duration_s": 4.5,
+      "transcript": "Aji chal Gai bus Karen"
+    },
+    {
+      "q_num": 4,
+      "role": "question",
+      "wpm_delta_pct": 0.0,
+      "pitch_var_delta_pct": 63.4,
+      "flags": [],
+      "integrity_status": "Consistent",
+      "verdict": "CLEAN",
+      "murmur_detected": false,
+      "wpm": 165.5,
+      "pitch_variance": 61.1,
+      "silence_ratio": 0.0,
+      "thinking_time": 1.7,
+      "word_count": 8,
+      "avg_volume": 0.005821360743444136,
+      "duration_s": 6.2,
+      "transcript": "han first round Mein pakka hoga to hai"
+    },
+    {
+      "q_num": 5,
+      "role": "question",
+      "wpm_delta_pct": 0.0,
+      "pitch_var_delta_pct": 63.4,
+      "flags": [
+        "Murmur / Low Audio"
+      ],
+      "integrity_status": "SUSPICIOUS",
+      "verdict": "SUSPICIOUS",
+      "murmur_detected": true,
+      "wpm": 200.0,
+      "pitch_variance": 61.1,
+      "silence_ratio": 0.0,
+      "thinking_time": 0.6,
+      "word_count": 3,
+      "avg_volume": 0.004334238625616033,
+      "duration_s": 4.2,
+      "transcript": "jacket ki Khali"
+    },
+    {
+      "q_num": 6,
+      "role": "question",
+      "wpm_delta_pct": 0.0,
+      "pitch_var_delta_pct": 33.4,
+      "flags": [
+        "Murmur / Low Audio"
+      ],
+      "integrity_status": "SUSPICIOUS",
+      "verdict": "SUSPICIOUS",
+      "murmur_detected": true,
+      "wpm": 0.0,
+      "pitch_variance": 49.9,
+      "silence_ratio": 0.0,
+      "thinking_time": 1.5,
+      "word_count": 0,
+      "avg_volume": 0.0037376593286744335,
+      "duration_s": 5.0,
+      "transcript": "(no speech detected)"
+    },
+    {
+      "q_num": 7,
+      "role": "question",
+      "wpm_delta_pct": 0.0,
+      "pitch_var_delta_pct": 35.8,
+      "flags": [
+        "Murmur / Low Audio"
+      ],
+      "integrity_status": "SUSPICIOUS",
+      "verdict": "SUSPICIOUS",
+      "murmur_detected": true,
+      "wpm": 41.9,
+      "pitch_variance": 50.8,
+      "silence_ratio": 0.0,
+      "thinking_time": 3.9,
+      "word_count": 3,
+      "avg_volume": 0.00339569856656312,
+      "duration_s": 7.8,
+      "transcript": "Hamari Basti chunav"
+    },
+    {
+      "q_num": 8,
+      "role": "question",
+      "wpm_delta_pct": 0.0,
+      "pitch_var_delta_pct": 42.2,
+      "flags": [
+        "Murmur / Low Audio"
+      ],
+      "integrity_status": "SUSPICIOUS",
+      "verdict": "SUSPICIOUS",
+      "murmur_detected": true,
+      "wpm": 68.2,
+      "pitch_variance": 53.2,
+      "silence_ratio": 0.0,
+      "thinking_time": 4.3,
+      "word_count": 5,
+      "avg_volume": 0.0019883859423917238,
+      "duration_s": 7.4,
+      "transcript": "han jaldi se nikal Jata"
+    },
+    {
+      "q_num": 9,
+      "role": "question",
+      "wpm_delta_pct": 0.0,
+      "pitch_var_delta_pct": 49.5,
+      "flags": [
+        "Murmur / Low Audio"
+      ],
+      "integrity_status": "SUSPICIOUS",
+      "verdict": "SUSPICIOUS",
+      "murmur_detected": true,
+      "wpm": 0.0,
+      "pitch_variance": 55.9,
+      "silence_ratio": 0.0,
+      "thinking_time": 0.7,
+      "word_count": 0,
+      "avg_volume": 0.001987057132079224,
+      "duration_s": 3.8,
+      "transcript": "(no speech detected)"
+    }
+  ],
+  "summary": {
+    "total_questions": 10,
+    "total_suspicious_activities": 8,
+    "total_flags_raised": 8,
+    "suspicious_q_nums": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "overall_verdict": "REVIEW RECOMMENDED"
+  }
+}

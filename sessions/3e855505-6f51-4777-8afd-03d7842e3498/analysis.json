@@ -1,0 +1,113 @@
+{
+  "interview_behaviour_summary": {
+    "total_questions_analysed": 10,
+    "average_speaking_speed": 0.3,
+    "overall_consistency_score": 100
+  },
+  "suspicious_behaviour_flags": {
+    "session_level_flags": [],
+    "total_flags_count": 0
+  },
+  "metrics_per_question": [
+    {
+      "question_number": 0,
+      "duration_seconds": 10.0,
+      "silence_ratio": 0.0,
+      "speaking_speed": 0.0,
+      "background_noise": 1.4663824262597204e-05,
+      "pitch_variation": 0.04161036426850351,
+      "response_start_delay": 0.0,
+      "flags": []
+    },
+    {
+      "question_number": 0,
+      "duration_seconds": 10.0,
+      "silence_ratio": 0.0,
+      "speaking_speed": 0.5,
+      "background_noise": 1.4659876555995374e-05,
+      "pitch_variation": 0.06530561577675938,
+      "response_start_delay": 0.0,
+      "flags": []
+    },
+    {
+      "question_number": 0,
+      "duration_seconds": 10.0,
+      "silence_ratio": 0.0,
+      "speaking_speed": 0.0,
+      "background_noise": 1.4620104669922022e-05,
+      "pitch_variation": 0.03946920161269459,
+      "response_start_delay": 0.0,
+      "flags": []
+    },
+    {
+      "question_number": 0,
+      "duration_seconds": 3.8000000000000003,
+      "silence_ratio": 0.0,
+      "speaking_speed": 0.0,
+      "background_noise": 1.4628102456067826e-05,
+      "pitch_variation": 0.05772527975534204,
+      "response_start_delay": 0.7000000000000001,
+      "flags": []
+    },
+    {
+      "question_number": 0,
+      "duration_seconds": 10.0,
+      "silence_ratio": 0.0,
+      "speaking_speed": 0.9,
+      "background_noise": 1.4624106309491305e-05,
+      "pitch_variation": 0.03898895446774249,
+      "response_start_delay": 0.0,
+      "flags": []
+    },
+    {
+      "question_number": 0,
+      "duration_seconds": 10.0,
+      "silence_ratio": 0.0,
+      "speaking_speed": 0.2,
+      "background_noise": 1.4628102456067826e-05,
+      "pitch_variation": 0.03994207860693941,
+      "response_start_delay": 0.0,
+      "flags": []
+    },
+    {
+      "question_number": 0,
+      "duration_seconds": 10.0,
+      "silence_ratio": 0.0,
+      "speaking_speed": 0.4,
+      "background_noise": 1.463209313221013e-05,
+      "pitch_variation": 0.03867261166813385,
+      "response_start_delay": 0.0,
+      "flags": []
+    },
+    {
+      "question_number": 0,
+      "duration_seconds": 10.0,
+      "silence_ratio": 0.0,
+      "speaking_speed": 0.0,
+      "background_noise": 1.463209313221013e-05,
+      "pitch_variation": 0.039669591358938563,
+      "response_start_delay": 0.0,
+      "flags": []
+    },
+    {
+      "question_number": 0,
+      "duration_seconds": 10.0,
+      "silence_ratio": 0.0,
+      "speaking_speed": 0.2,
+      "background_noise": 1.463209313221013e-05,
+      "pitch_variation": 0.0384095503140102,
+      "response_start_delay": 0.0,
+      "flags": []
+    },
+    {
+      "question_number": 0,
+      "duration_seconds": 10.0,
+      "silence_ratio": 0.0,
+      "speaking_speed": 0.8,
+      "background_noise": 1.4628102456067826e-05,
+      "pitch_variation": 0.03980035487443605,
+      "response_start_delay": 0.0,
+      "flags": []
+    }
+  ]
+}

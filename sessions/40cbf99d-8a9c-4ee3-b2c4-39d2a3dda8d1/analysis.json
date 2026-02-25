@@ -1,0 +1,145 @@
+{
+  "baseline": {
+    "wpm": 54.0,
+    "pitch_variance": 84.3,
+    "filler_ratio": 0.9
+  },
+  "questions": [
+    {
+      "q_num": 1,
+      "wpm": 0.0,
+      "wpm_delta": -1.0,
+      "pitch_variance": 38.6,
+      "thinking_time": 0.0,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS"
+    },
+    {
+      "q_num": 2,
+      "wpm": 54.0,
+      "wpm_delta": 0.0,
+      "pitch_variance": 84.3,
+      "thinking_time": 0.0,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS"
+    },
+    {
+      "q_num": 3,
+      "wpm": 14.3,
+      "wpm_delta": -0.735,
+      "pitch_variance": 50.5,
+      "thinking_time": 4.1,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS",
+      "wpm_delta_pct": -73.5,
+      "pitch_var_delta_pct": -40.1,
+      "integrity_flags": [
+        "Fluency Anomaly",
+        "Monotone/Reading Detected"
+      ],
+      "integrity_status": "SUSPICIOUS"
+    },
+    {
+      "q_num": 4,
+      "wpm": 0.0,
+      "wpm_delta": -1.0,
+      "pitch_variance": 40.5,
+      "thinking_time": 0.0,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS",
+      "wpm_delta_pct": -100.0,
+      "pitch_var_delta_pct": -52.0,
+      "integrity_flags": [
+        "Monotone/Reading Detected"
+      ],
+      "integrity_status": "SUSPICIOUS"
+    },
+    {
+      "q_num": 5,
+      "wpm": 0.0,
+      "wpm_delta": -1.0,
+      "pitch_variance": 39.0,
+      "thinking_time": 6.6,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS",
+      "wpm_delta_pct": -100.0,
+      "pitch_var_delta_pct": -53.7,
+      "integrity_flags": [
+        "Monotone/Reading Detected"
+      ],
+      "integrity_status": "SUSPICIOUS"
+    },
+    {
+      "q_num": 6,
+      "wpm": 0.0,
+      "wpm_delta": -1.0,
+      "pitch_variance": 54.0,
+      "thinking_time": 0.9,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS",
+      "wpm_delta_pct": -100.0,
+      "pitch_var_delta_pct": -36.0,
+      "integrity_flags": [],
+      "integrity_status": "Consistent"
+    },
+    {
+      "q_num": 7,
+      "wpm": 0.0,
+      "wpm_delta": -1.0,
+      "pitch_variance": 38.5,
+      "thinking_time": 0.0,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS",
+      "wpm_delta_pct": -100.0,
+      "pitch_var_delta_pct": -54.3,
+      "integrity_flags": [
+        "Monotone/Reading Detected"
+      ],
+      "integrity_status": "SUSPICIOUS"
+    },
+    {
+      "q_num": 8,
+      "wpm": 12.1,
+      "wpm_delta": -0.776,
+      "pitch_variance": 36.2,
+      "thinking_time": 9.0,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS",
+      "wpm_delta_pct": -77.6,
+      "pitch_var_delta_pct": -57.0,
+      "integrity_flags": [
+        "Fluency Anomaly",
+        "Monotone/Reading Detected"
+      ],
+      "integrity_status": "SUSPICIOUS"
+    },
+    {
+      "q_num": 9,
+      "wpm": 0.0,
+      "wpm_delta": -1.0,
+      "pitch_variance": 38.1,
+      "thinking_time": 0.0,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS",
+      "wpm_delta_pct": -100.0,
+      "pitch_var_delta_pct": -54.8,
+      "integrity_flags": [
+        "Monotone/Reading Detected"
+      ],
+      "integrity_status": "SUSPICIOUS"
+    },
+    {
+      "q_num": 10,
+      "wpm": 0.0,
+      "wpm_delta": -1.0,
+      "pitch_variance": 55.1,
+      "thinking_time": 1.0,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS",
+      "wpm_delta_pct": -100.0,
+      "pitch_var_delta_pct": -34.6,
+      "integrity_flags": [],
+      "integrity_status": "Consistent"
+    }
+  ]
+}

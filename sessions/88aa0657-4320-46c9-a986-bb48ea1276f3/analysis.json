@@ -1,0 +1,99 @@
+{
+  "baseline": {
+    "wpm": 165.5,
+    "pitch_variance": 61.1,
+    "filler_ratio": 0.7
+  },
+  "questions": [
+    {
+      "q_num": 1,
+      "wpm": 0.0,
+      "wpm_delta": -1.0,
+      "pitch_variance": 37.4,
+      "thinking_time": 0.0,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS"
+    },
+    {
+      "q_num": 2,
+      "wpm": 0.0,
+      "wpm_delta": -1.0,
+      "pitch_variance": 39.0,
+      "thinking_time": 0.0,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS"
+    },
+    {
+      "q_num": 3,
+      "wpm": 0.0,
+      "wpm_delta": -1.0,
+      "pitch_variance": 38.8,
+      "thinking_time": 0.0,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS"
+    },
+    {
+      "q_num": 4,
+      "wpm": 200.0,
+      "wpm_delta": 0.208,
+      "pitch_variance": 63.6,
+      "thinking_time": 1.1,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS"
+    },
+    {
+      "q_num": 5,
+      "wpm": 165.5,
+      "wpm_delta": -0.0,
+      "pitch_variance": 61.1,
+      "thinking_time": 1.7,
+      "murmur_detected": false,
+      "verdict": "CLEAN"
+    },
+    {
+      "q_num": 6,
+      "wpm": 200.0,
+      "wpm_delta": 0.208,
+      "pitch_variance": 61.1,
+      "thinking_time": 0.6,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS"
+    },
+    {
+      "q_num": 7,
+      "wpm": 0.0,
+      "wpm_delta": -1.0,
+      "pitch_variance": 49.9,
+      "thinking_time": 1.5,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS"
+    },
+    {
+      "q_num": 8,
+      "wpm": 41.9,
+      "wpm_delta": -0.747,
+      "pitch_variance": 50.8,
+      "thinking_time": 3.9,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS"
+    },
+    {
+      "q_num": 9,
+      "wpm": 68.2,
+      "wpm_delta": -0.588,
+      "pitch_variance": 53.2,
+      "thinking_time": 4.3,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS"
+    },
+    {
+      "q_num": 10,
+      "wpm": 0.0,
+      "wpm_delta": -1.0,
+      "pitch_variance": 55.9,
+      "thinking_time": 0.7,
+      "murmur_detected": true,
+      "verdict": "SUSPICIOUS"
+    }
+  ]
+}

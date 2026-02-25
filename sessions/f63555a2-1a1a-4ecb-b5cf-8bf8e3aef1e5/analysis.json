@@ -1,0 +1,134 @@
+{
+  "interview_behaviour_summary": {
+    "total_questions_analysed": 10,
+    "average_speaking_speed": 2.802312076847771,
+    "overall_consistency_score": 0
+  },
+  "suspicious_behaviour_flags": {
+    "session_level_flags": [
+      "unstable speaking speed (std: 2.11)"
+    ],
+    "total_flags_count": 11
+  },
+  "metrics_per_question": [
+    {
+      "question_number": 0,
+      "duration_seconds": 13.3,
+      "silence_ratio": 0.22556390977443608,
+      "speaking_speed": 0.0,
+      "background_noise": 1.4679562557490066e-05,
+      "pitch_variation": 0.042775376497760795,
+      "response_start_delay": 9.9,
+      "flags": [
+        "very long pause before answering"
+      ]
+    },
+    {
+      "question_number": 1,
+      "duration_seconds": 10.600000000000001,
+      "silence_ratio": 0.8396226415094339,
+      "speaking_speed": 7.05882352941176,
+      "background_noise": 1.4779893543058028e-05,
+      "pitch_variation": 0.10032818481141641,
+      "response_start_delay": 0.6000000000000001,
+      "flags": [
+        "excessive silence during speaking"
+      ]
+    },
+    {
+      "question_number": 2,
+      "duration_seconds": 6.300000000000001,
+      "silence_ratio": 0.47619047619047616,
+      "speaking_speed": 2.1212121212121207,
+      "background_noise": 1.4628102456067826e-05,
+      "pitch_variation": 0.060823965308038595,
+      "response_start_delay": 3.2,
+      "flags": [
+        "excessive silence during speaking"
+      ]
+    },
+    {
+      "question_number": 3,
+      "duration_seconds": 10.0,
+      "silence_ratio": 0.0,
+      "speaking_speed": 0.2,
+      "background_noise": 1.4628102456067826e-05,
+      "pitch_variation": 0.050053130675990334,
+      "response_start_delay": 0.0,
+      "flags": []
+    },
+    {
+      "question_number": 4,
+      "duration_seconds": 10.4,
+      "silence_ratio": 0.625,
+      "speaking_speed": 3.0769230769230766,
+      "background_noise": 1.4667766695034849e-05,
+      "pitch_variation": 0.05188475937483145,
+      "response_start_delay": 2.7,
+      "flags": [
+        "excessive silence during speaking"
+      ]
+    },
+    {
+      "question_number": 5,
+      "duration_seconds": 4.6000000000000005,
+      "silence_ratio": 0.6521739130434782,
+      "speaking_speed": 4.999999999999998,
+      "background_noise": 1.4663824262597204e-05,
+      "pitch_variation": 0.056088546969149645,
+      "response_start_delay": 1.5,
+      "flags": [
+        "excessive silence during speaking"
+      ]
+    },
+    {
+      "question_number": 6,
+      "duration_seconds": 7.5,
+      "silence_ratio": 0.6133333333333334,
+      "speaking_speed": 3.448275862068966,
+      "background_noise": 1.4648001578249307e-05,
+      "pitch_variation": 0.1481961953476887,
+      "response_start_delay": 2.3000000000000003,
+      "flags": [
+        "excessive silence during speaking"
+      ]
+    },
+    {
+      "question_number": 7,
+      "duration_seconds": 10.3,
+      "silence_ratio": 0.6019417475728155,
+      "speaking_speed": 1.9512195121951217,
+      "background_noise": 1.4628102456067826e-05,
+      "pitch_variation": 0.076508681467193,
+      "response_start_delay": 3.6,
+      "flags": [
+        "excessive silence during speaking"
+      ]
+    },
+    {
+      "question_number": 8,
+      "duration_seconds": 10.700000000000001,
+      "silence_ratio": 0.4392523364485981,
+      "speaking_speed": 0.9999999999999999,
+      "background_noise": 1.4640058162657804e-05,
+      "pitch_variation": 0.06737550591101713,
+      "response_start_delay": 5.5,
+      "flags": [
+        "very long pause before answering",
+        "excessive silence during speaking"
+      ]
+    },
+    {
+      "question_number": 9,
+      "duration_seconds": 4.4,
+      "silence_ratio": 0.7272727272727273,
+      "speaking_speed": 4.166666666666666,
+      "background_noise": 1.4651965235260246e-05,
+      "pitch_variation": 0.12345649830257693,
+      "response_start_delay": 0.5,
+      "flags": [
+        "excessive silence during speaking"
+      ]
+    }
+  ]
+}
