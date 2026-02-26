@@ -1,0 +1,11 @@
+{
+    "id": "backend-dev",
+    "title": "Backend Python Developer",
+    "overview": "Looking for a seasoned Python engineer to develop scalable APIs and microservices using FastAPI.",
+    "requirements": [
+        "4+ years of Python experience, specifically FastAPI or Django",
+        "Experience with PostgreSQL and Redis caching",
+        "Knowledge of asynchronous programming and message queues like RabbitMQ",
+        "Docker and Kubernetes experience is a plus"
+    ]
+}
