@@ -1,0 +1,11 @@
+{
+    "id": "devops-engineer",
+    "title": "DevOps Engineer",
+    "overview": "Join our infrastructure team to automate deployments, ensure high availability, and manage our cloud architecture.",
+    "requirements": [
+        "Deep AWS knowledge (EC2, S3, IAM, VPC)",
+        "Strong CI/CD experience using GitHub Actions or Jenkins",
+        "Infrastructure as Code using Terraform or CloudFormation",
+        "Strong understanding of Linux administration and Bash scripting"
+    ]
+}

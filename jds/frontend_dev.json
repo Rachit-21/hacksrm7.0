@@ -1,0 +1,10 @@
+{
+    "id": "frontend-dev",
+    "title": "Frontend Developer",
+    "overview": "We are seeking a Frontend Developer to build modern React applications with a focus on CSS and animations.",
+    "requirements": [
+        "3+ years of React experience",
+        "Strong understanding of CSS, Tailwind, and Framer Motion",
+        "Experience consuming REST and GraphQL APIs"
+    ]
+}

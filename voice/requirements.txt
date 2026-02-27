@@ -1,0 +1,20 @@
+# AI Voice Interview Engine — Python Dependencies
+#
+# Install everything with:
+#   pip install -r requirements.txt
+#
+# Tested on Python 3.10+
+
+# Text-to-speech (offline, no API key)
+pyttsx3>=2.90
+
+# Audio recording
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy>=1.24.0
+
+# Speech-to-text (Google Web Speech API + optional Sphinx offline)
+SpeechRecognition>=3.10.0
+
+# Optional: offline STT fallback (uncomment to enable)
+# pocketsphinx>=5.0.0
